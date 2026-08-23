@@ -50,9 +50,6 @@ body {
     flex-wrap: wrap;
 }
 
-
-/* Navbar links */
-
 .nav a {
     color: white;
 
@@ -64,17 +61,13 @@ body {
     white-space: nowrap;
 }
 
-
-/* Navbar icons */
-
 .nav .material-symbols-outlined {
-    display: inline-flex;
-
-    align-items: center;
-    justify-content: center;
-
     width: 24px;
     height: 24px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 
     flex-shrink: 0;
 
@@ -83,7 +76,7 @@ body {
 
 
 /* =========================================================
-   FOOD / LOGO
+   LOGO / FOOD
 ========================================================= */
 
 .food {
@@ -111,16 +104,12 @@ input {
     padding: 8px 15px;
 
     border: none;
-
     border-radius: 6px;
 
     outline: none;
 
     text-align: center;
 }
-
-
-/* Search icon */
 
 .search {
     display: inline-flex;
@@ -192,7 +181,6 @@ h1 {
     margin: 20px auto;
 
     display: flex;
-
     align-items: center;
     justify-content: center;
 
@@ -234,9 +222,6 @@ table {
     min-width: 0;
 }
 
-
-/* Table heading */
-
 th {
     padding: 12px 15px;
 
@@ -252,9 +237,6 @@ th {
 
     overflow-wrap: anywhere;
 }
-
-
-/* Table data */
 
 td {
     padding: 12px 15px;
@@ -288,11 +270,6 @@ table img {
     border-radius: 8px;
 }
 
-
-/* =========================================================
-   GENERAL IMAGES
-========================================================= */
-
 img {
     max-width: 100%;
 }
@@ -307,18 +284,11 @@ img {
 
     width: 100%;
 
-    /*
-       Important:
-       Footer fixed/compact height
-    */
-
-    height: 220px;
-
-    min-height: 0;
+    min-height: 250px;
 
     margin-top: 40px;
 
-    padding: 28px 8%;
+    padding: 32px 8%;
 
     background-color: rgb(76, 166, 47);
 
@@ -329,26 +299,13 @@ img {
 
 
 /* =========================================================
-   FOOTER RESET
-   Prevent old margins from making footer huge
-========================================================= */
-
-.footer h1,
-.footer h2,
-.footer h3,
-.footer p,
-.footer address,
-.footer div {
-    box-sizing: border-box;
-}
-
-
-/* =========================================================
    FOOTER TITLE
 ========================================================= */
 
 .footer h2 {
-    margin: 0 0 18px 0;
+    margin: 0 0 20px 0;
+
+    padding: 0;
 
     color: white;
 
@@ -377,7 +334,7 @@ img {
 
     color: white;
 
-    font-size: 23px;
+    font-size: 22px;
 
     line-height: 1.3;
 }
@@ -400,7 +357,7 @@ img {
 
     color: white;
 
-    font-size: 23px;
+    font-size: 22px;
 
     font-style: normal;
 
@@ -425,21 +382,21 @@ img {
 
     color: white;
 
-    font-size: 23px;
+    font-size: 22px;
 
     line-height: 1.3;
 }
 
 
 /* =========================================================
-   FOOTER ICONS
+   FOOTER MATERIAL ICONS
 ========================================================= */
 
 .footer .material-symbols-outlined {
     width: 35px;
-    min-width: 35px;
-
     height: 35px;
+
+    min-width: 35px;
 
     display: inline-flex;
 
@@ -451,31 +408,29 @@ img {
 
 
 /* =========================================================
-   FOLLOW
-   RIGHT SIDE
+   FOLLOW - RIGHT SIDE
 ========================================================= */
 
 .footer .follow {
     position: absolute;
 
-    right: 7%;
+    right: 8%;
 
     top: 50%;
 
     transform: translateY(-50%);
 
-    width: auto;
-
     margin: 0;
+
     padding: 0;
 
     display: flex;
 
     align-items: center;
 
-    justify-content: flex-end;
+    justify-content: center;
 
-    gap: 22px;
+    gap: 25px;
 
     color: white;
 
@@ -488,7 +443,7 @@ img {
 
 
 /* =========================================================
-   FACEBOOK / INSTAGRAM IMAGES
+   SOCIAL MEDIA IMAGES
 ========================================================= */
 
 .footer .follow img {
@@ -508,33 +463,18 @@ img {
 }
 
 
-/* Facebook */
-
-.footer .follow img:first-of-type {
-    margin-left: 5px;
-}
-
-
-/* Instagram */
-
-.footer .follow img:last-of-type {
-    margin-right: 0;
-}
-
-
 /* =========================================================
-   FOLLOW LINKS
+   REMOVE OLD FOOTER MARGINS
 ========================================================= */
 
-.footer .follow a {
-    display: inline-flex;
+.footer h3 {
+    margin: 0;
+    padding: 0;
+}
 
-    align-items: center;
-    justify-content: center;
-
-    color: white;
-
-    flex-shrink: 0;
+.footer .h3 {
+    margin: 0;
+    padding: 0;
 }
 
 
@@ -551,11 +491,9 @@ img {
         padding-right: 20px;
     }
 
-
     input {
         width: 250px;
     }
-
 
     .menu {
         width: calc(100% - 30px);
@@ -563,12 +501,10 @@ img {
         padding: 20px;
     }
 
-
     .footer {
         padding-left: 5%;
         padding-right: 5%;
     }
-
 
     .footer .follow {
         right: 5%;
@@ -578,12 +514,10 @@ img {
         font-size: 25px;
     }
 
-
     .footer .follow img {
         width: 58px;
         height: 58px;
     }
-
 
     .footer .call,
     .footer address,
@@ -594,30 +528,30 @@ img {
 
 
 /* =========================================================
-   TABLET / SMALL SCREEN
+   SMALL TABLET
 ========================================================= */
 
 @media (max-width: 850px) {
 
     .footer {
-        height: 230px;
-    }
+        min-height: 270px;
 
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
 
     .footer .follow {
         right: 4%;
 
-        font-size: 22px;
-
         gap: 12px;
-    }
 
+        font-size: 22px;
+    }
 
     .footer .follow img {
         width: 52px;
         height: 52px;
     }
-
 
     .footer .call,
     .footer address,
@@ -638,9 +572,7 @@ img {
     }
 
 
-    /* -------------------------
-       NAVBAR
-    ------------------------- */
+    /* NAVBAR */
 
     .nav {
         min-height: 0;
@@ -654,11 +586,9 @@ img {
         gap: 10px;
     }
 
-
     .nav a {
         justify-content: flex-start;
     }
-
 
     .food {
         justify-content: center;
@@ -668,7 +598,6 @@ img {
         font-size: 22px;
     }
 
-
     input {
         width: 100%;
 
@@ -677,15 +606,12 @@ img {
         min-height: 40px;
     }
 
-
     .search {
         width: 100%;
     }
 
 
-    /* -------------------------
-       MENU
-    ------------------------- */
+    /* MENU */
 
     .menu {
         width: calc(100% - 20px);
@@ -699,7 +625,6 @@ img {
         overflow-x: hidden;
     }
 
-
     h1 {
         font-size: 28px;
 
@@ -707,18 +632,13 @@ img {
     }
 
 
-    /* -------------------------
-       TABLE
-    ------------------------- */
+    /* TABLE */
 
     table {
         width: 100%;
 
         table-layout: fixed;
-
-        min-width: 0;
     }
-
 
     th,
     td {
@@ -731,7 +651,6 @@ img {
         overflow-wrap: anywhere;
     }
 
-
     table img {
         width: 50px;
 
@@ -739,16 +658,14 @@ img {
     }
 
 
-    /* -------------------------
-       FOOTER
-    ------------------------- */
+    /* FOOTER */
 
     .footer {
         width: 100%;
 
-        height: auto;
-
         min-height: 0;
+
+        height: auto;
 
         margin-top: 25px;
 
@@ -757,13 +674,11 @@ img {
         overflow: hidden;
     }
 
-
     .footer h2 {
-        font-size: 25px;
+        font-size: 26px;
 
         margin-bottom: 18px;
     }
-
 
     .footer .call,
     .footer address,
@@ -780,9 +695,7 @@ img {
     }
 
 
-    /* -------------------------
-       FOLLOW RIGHT
-    ------------------------- */
+    /* FOLLOW */
 
     .footer .follow {
         position: static;
@@ -791,7 +704,7 @@ img {
 
         width: 100%;
 
-        margin-top: 20px;
+        margin-top: 22px;
 
         display: flex;
 
@@ -801,11 +714,10 @@ img {
 
         gap: 10px;
 
-        font-size: 19px;
+        font-size: 20px;
 
         white-space: nowrap;
     }
-
 
     .footer .follow img {
         width: 50px;
@@ -827,11 +739,9 @@ img {
         padding: 10px;
     }
 
-
     .food {
         font-size: 20px;
     }
-
 
     input {
         font-size: 14px;
@@ -848,11 +758,9 @@ img {
         margin: 10px auto;
     }
 
-
     h1 {
         font-size: 24px;
     }
-
 
     .a {
         width: 90px;
@@ -870,7 +778,6 @@ img {
         font-size: 12px;
     }
 
-
     table img {
         width: 40px;
 
@@ -886,11 +793,9 @@ img {
         margin-top: 20px;
     }
 
-
     .footer h2 {
         font-size: 23px;
     }
-
 
     .footer .call,
     .footer address,
@@ -899,9 +804,6 @@ img {
 
         gap: 8px;
     }
-
-
-    /* FOLLOW */
 
     .footer .follow {
         justify-content: flex-end;
@@ -913,7 +815,6 @@ img {
         font-size: 17px;
     }
 
-
     .footer .follow img {
         width: 45px;
 
@@ -923,7 +824,7 @@ img {
 
 
 /* =========================================================
-   VERY SMALL PHONES
+   VERY SMALL MOBILE
 ========================================================= */
 
 @media (max-width: 360px) {
@@ -933,20 +834,17 @@ img {
         padding-right: 12px;
     }
 
-
     .footer .call,
     .footer address,
     .footer .email {
         font-size: 13px;
     }
 
-
     .footer .follow {
         font-size: 15px;
 
         gap: 6px;
     }
-
 
     .footer .follow img {
         width: 40px;
